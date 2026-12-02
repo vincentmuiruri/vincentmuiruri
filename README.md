@@ -15,9 +15,9 @@
 
 ### 🚀 About Me
 
-- 🔭 **Currently exploring:** IFRS 9 modelling, credit risk analytics, and predictive modelling.
+- 🔭 **Currently exploring:** Knowledge Graphs, Ontology, and Smart-practical AI Agents.
 - 🌱 **Currently learning:** Docker, Apache Airflow, and dbt to build scalable, reliable data pipelines.
-- 🤝 **Open to collaborating on:** Data science, fraud analytics, modern data engineering, and AI-powered solutions.
+- 🤝 **Open to collaborating on:** Data science, decisioning analytics, modern data engineering, and AI-powered solutions.
 - 📊 **What I do:** Transform complex data into actionable insights through analytics, data visualization, and machine learning.
 - 🤖 **What excites me:** Building AI agents and automating workflows that make data-driven work smarter and more efficient.
 - ✍️ **Beyond the code:** An aspiring technical writer passionate about sharing knowledge and exploring innovative ideas.
