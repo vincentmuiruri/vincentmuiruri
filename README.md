@@ -1,9 +1,9 @@
- <p align="center">
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=ad66f0&height=180&section=header&text=Hello!%20I'm%20Vincent&fontColor=ffffff&fontSize=45" alt="Hello! I'm Vincent" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=805&height=44&lines=Data+Scientist+|+Data+Specialist;Building+Data+Pipelines+%26+AI-Powered+Workflows;Turning+Complex+Data+into+Actionable+Insights" alt="Data Scientist | Data Engineering | AI Automation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=805&height=44&lines=Data+%26+AI+Specialist;Building+Data+Products+%26+AI-Powered+Solutions;Turning+Complex+Data+into+Actionable+Insights;Embracing+Automation+%26+Innovation" alt="Data &amp; AI Specialist | Building data products &amp; AI-powered solutions | Turning complex data into actionable insights | Embracing automation &amp; innovation" />
 </p>
 
 
@@ -246,7 +246,7 @@ A selection of projects spanning **financial risk modelling, fraud analytics, mo
 <p align="center">
   <img
     width="100%"
-    src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=vincentmuiruri&bg_color=00000000&color=a855f7&line=a855f7&point=c9d1d9&area=true&hide_border=true"
+    src="assets/activity-graph.svg"
     alt="GitHub contribution activity graph for Vincent Muiruri"
   />
 </p>
